@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contextstitch-mcp"
+version = "0.5.0"
+description = "Source-backed project memory for Claude Code over MCP"
+requires-python = ">=3.11"
+authors = [{name = "Kevin Lackey"}]
+license = {file = "LICENSE"}
+readme = "README.md"
+
+[project.urls]
+Homepage = "https://contextstitch.tech"
+Repository = "https://github.com/jabberwoq-archon/contextstitchmcp"
+
+[project.scripts]
+cs = "contextstitch.cli:main"
+
+[tool.setuptools]
+packages = ["contextstitch"]
+
+[tool.setuptools.package-data]
+contextstitch = ["schema.sql"]

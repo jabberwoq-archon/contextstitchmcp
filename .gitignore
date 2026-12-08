@@ -1,0 +1,8 @@
+.venv/
+.contextstitch/
+__pycache__/
+*.pyc
+build/
+dist/
+*.egg-info/
+.env*
